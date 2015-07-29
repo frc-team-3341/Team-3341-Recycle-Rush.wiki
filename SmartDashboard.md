@@ -11,3 +11,5 @@ Number defaults to a floating point number. Other types of data have different f
 It is also possible to get the value of a SmartDashboard field to use for the robot program. This value can be changed on the fly to have tune-able values. Just use the Get version of the functions such as
 
 `SmartDashboard::GetNumber("Field name", default_value)`
+
+This is just the basics and mostly what we have used in SmartDashboard but more info is available [here](http://wpilib.screenstepslive.com/s/4485/m/26401)
