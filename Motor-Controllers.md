@@ -29,3 +29,5 @@ Our team has found Talons to be the best for motors that do not need limit switc
 A servo is a controller that can be set to a desired position. Most servos have a 180 degree range and they lock at a certain position depending on the signal sent to them. In code, there is a Servo class that is instantiated as
 `new Servo(int pwm_port)`
 the Set function can be given a value between 0.0 and 1.0 where 0.0 is one extreme of the servo range and 1.0 is the other extreme. SetAngle can also be used but will not work for all servos so use with caution.
+
+![](http://www.elecfreaks.com/store/images/ES08A-C.jpg)
